@@ -1,10 +1,10 @@
 import { ExperienceItem, SkillCategory, ProjectItem } from './types';
 
 export const statsData = [
-  { value: 2.5, label: 'Revenue Tracked', suffix: 'FY26', desc: '' },
-  { value: 6, label: 'Projects Shipped', suffix: 'Delivered', desc: 'End-to-end analytics, ML, BI, and CRM builds.' },
-  { value: 12, label: 'Core Tools', suffix: 'Tech Stack', desc: 'Python, SQL, PostgreSQL, Fabric, Power BI, Streamlit, XGBoost, more.' },
-  { value: 4, label: 'ML Models', suffix: 'In Production', desc: 'Lead scoring, survival analysis, CLV, and causal uplift.' }
+  { value: 2.5, label: '$2.5M+', suffix: 'FY26 Revenue Tracked', desc: '' },
+  { value: 6, label: '06+', suffix: 'Projects Shipped', desc: 'End-to-end analytics, ML, BI, and CRM builds.' },
+  { value: 12, label: '12+', suffix: 'Core Tools', desc: 'Python, SQL, PostgreSQL, Fabric, Power BI, Streamlit, XGBoost, more.' },
+  { value: 4, label: '04+', suffix: 'ML Models in Production', desc: 'Lead scoring, survival analysis, CLV, and causal uplift.' }
 ];
  
 export const experienceData: ExperienceItem[] = [

@@ -152,7 +152,6 @@ export default function About() {
           <div className="lg:col-span-5 grid grid-cols-2 gap-4 w-full">
             {statsData.map((stat, idx) => {
               const hasPlus = stat.label.includes('+');
-              const suffix = hasPlus ? '+' : '';
               return (
                 <div
                   key={idx}
@@ -160,21 +159,20 @@ export default function About() {
                 >
                   <Counter
                     targetValue={stat.value}
-                    suffixStr={suffix}
+                    suffixStr={hasPlus ? 'M+' : '+'}
                     labelPrefix="0"
                   />
                   <div className="mt-4">
-                    {/* Cleaned up the h4 to only show the label */}
-                    <h4 className="font-sans font-bold text-xs sm:text-sm text-[#FFFFFF] tracking-tight mb-2 uppercase">
-                      {stat.label.replace('+', '')}
+                    <h4 className="font-sans font-bold text-base sm:text-lg text-[#FFFFFF] tracking-tight mb-2 uppercase">
+                      {stat.label}
                     </h4>
-                    <p className="font-mono text-[9px] uppercase text-blue-400 tracking-wider mb-2 leading-none">
+                    <p className="font-mono text-[10px] uppercase text-blue-400 tracking-wider mb-2 leading-none">
                       {stat.suffix.trim()}
                     </p>
                     {stat.suffix.trim() === 'Companies Worked' ? (
                       <CompaniesPopup />
                     ) : (
-                      <p className="font-sans text-[11px] text-[#B8B8B8] leading-tight">
+                      <p className="font-sans text-xs sm:text-sm text-[#B8B8B8] leading-tight mt-2">
                         {stat.desc}
                       </p>
                     )}
