@@ -1,7 +1,7 @@
 import { ExperienceItem, SkillCategory, ProjectItem } from './types';
 
 export const statsData = [
-  { value: 3, label: '$3M+', suffix: ' FY26 Revenue Tracked', desc: '' },
+  { value: 2.5, label: '$2.5M+', suffix: ' FY26 Revenue Tracked', desc: '' },
   { value: 6, label: '06+', suffix: ' Projects Shipped', desc: 'End-to-end analytics, ML, BI, and CRM builds.' },
   { value: 12, label: '12', suffix: ' Core Tools', desc: 'Python, SQL, PostgreSQL, Fabric, Power BI, Streamlit, XGBoost, more.' },
   { value: 4, label: '04', suffix: ' ML Models in Production', desc: 'Lead scoring, survival analysis, CLV, and causal uplift.' }
@@ -155,25 +155,26 @@ export const projectData: ProjectItem[] = [
     ]
   },
   {
-    id: 'project-crm',
-    title: 'CRM Reporting Solution',
-    subtitle: 'Lead Lifecycle Automation & Funnel Audit',
-    description: 'High-end analytical solution tracking quality metrics of inbound leads, bridging field operations and executive pipelines with systematic validation checks.',
-    longDescription: 'Addressing lead leakage and pipeline integrity, this solution standardises lead capture scoring and traces conversions through customer lifecycle checkpoints to reveal stages where potential contracts drop off.',
-    category: 'CRM Operations',
-    tech: ['CRM Ops', 'VBA Data Cleaner', 'Advanced Excel', 'Funnel Analytics'],
-    imageType: 'crm',
-    caseStudyMetrics: [
-      { label: 'Lead Leakage Prevented', value: '31%' },
-      { label: 'QA Check Automation', value: '95%' },
-      { label: 'Funnel Visibility', value: '100%' }
-    ],
-    keyOutcomes: [
-      'Enforced automated customer record data validation rules via script structures.',
-      'Mapped touchpoint latencies to reveal bottlenecks in regional account assignments.',
-      'Produced modular, presentation-ready slide decks directly bound to active reports.'
-    ]
-  },
+  id: 'project-lendingclub',
+  title: 'LENDINGCLUB - CREDIT RISK & PREDICTION',
+  subtitle: 'Credit Risk Modelling & Data Engineering',
+  liveDemo: 'https://fabric-credit-risk-lending-club.streamlit.app/',
+  description: 'An end-to-end credit risk project using PySpark for Bronze → Silver → Gold data processing, XGBoost for loan default prediction, and a 7-page Power BI dashboard covering portfolio risk, model performance, and high-risk loan identification. Achieved a ROC-AUC of 0.7031.',
+  longDescription: 'Built a credit risk analytics pipeline using LendingClub loan data, transforming raw records into structured datasets for machine learning. Trained and evaluated an XGBoost model to predict loan defaults and developed an interactive Power BI dashboard to explore portfolio characteristics, risk patterns, and model performance.',
+  category: 'CREDIT RISK ANALYTICS',
+  tech: ['PySpark', 'Python', 'XGBoost', 'Power BI', 'scikit-learn'],
+  imageType: 'crm',
+  caseStudyMetrics: [
+    { label: 'Loans Scored', value: '~269K' },
+    { label: 'ROC-AUC', value: '0.7031' },
+    { label: 'Default Recall', value: '5.62%' }
+  ],
+  keyOutcomes: [
+    'Built a Bronze → Silver → Gold data processing pipeline to prepare loan data for analysis and modelling.',
+    'Trained and evaluated an XGBoost model for loan default prediction using historical LendingClub data.',
+    'Developed a 7-page Power BI dashboard to explore portfolio risk, loan characteristics, and model performance.'
+  ]
+},
   {
     id: 'project-bi',
     title: 'Business Intelligence Dashboard',

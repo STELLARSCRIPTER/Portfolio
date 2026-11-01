@@ -82,8 +82,7 @@ function Counter({ targetValue, duration = 1200, labelPrefix = "0", suffixStr = 
     return () => clearInterval(timer);
   }, [hasAnimated, targetValue, duration]);
 
-  const formattedCount = count < 10 ? `${labelPrefix}${count}` : `${count}`;
-
+const formattedCount = (count < 10 && Number.isInteger(count)) ? `0${count}` : `${count}`;
   return (
     <div ref={elementRef} className="text-center md:text-left">
       <div className="font-mono text-3xl sm:text-4xl lg:text-5xl font-black text-blue-500 tracking-tight leading-none mb-1">
@@ -117,13 +116,19 @@ export default function About() {
               ABOUT ME
             </h2>
             
-            <p className="font-sans text-sm sm:text-base leading-relaxed text-[#B8B8B8] mb-6">
-Analytics engineer with an M.Sc in Mathematics and hands-on experience building end-to-end data platforms across Microsoft Fabric, PostgreSQL, and Python. At Frost & Sullivan, I own the CRM analytics layer tracking $3M+ in FY26 revenue across 7,600+ enquiries, 3,200+ leads, and 5 global regions.
-            </p>
-            
-            <p className="font-sans text-sm sm:text-base leading-relaxed text-[#B8B8B8] mb-10">
-Independently built CreditPulse — a live CRM analytics platform with four production ML models spanning lead scoring, survival analysis, customer lifetime value, and causal uplift. My work sits at the intersection of CRM operations, data engineering, and machine learning.            </p>
-
+            {/* NEW PARAGRAPH STRUCTURE */}
+            <div className="space-y-6 mb-6">
+              <p className="font-sans text-sm sm:text-base leading-relaxed text-[#B8B8B8]">
+                Hi, I'm Sanjay, a mathematics graduate working in CRM analytics and data engineering at Frost & Sullivan. I work with CRM and business data to improve lead management, track performance, and make information more useful for business decisions. My work involves Microsoft Fabric, SQL, Python, and Power BI. With a background in Mathematics, I've always been interested in understanding how things work. That curiosity has led me from mathematical studies into analytics, business technology, and machine learning.
+              </p>
+              <p className="font-sans text-sm sm:text-base leading-relaxed text-[#B8B8B8]">
+                I also built CreditPulse, an independent CRM &amp; RevOps analytics project that combines data engineering, machine learning, and interactive dashboards.
+              </p>
+              <p className="font-sans text-sm sm:text-base leading-relaxed text-[#B8B8B8]">
+                Outside work, I train in MMA, including boxing, kickboxing, Muay Thai, and grappling. It's something I genuinely enjoy pursuing alongside my interest in technology.
+              </p>
+            </div>
+        
             <div className="border-t border-[#2A2A2A] pt-8">
               <h3 className="font-mono text-[11px] text-[#FFFFFF] uppercase tracking-wider mb-6">
                 Core Alignment &amp; Strengths

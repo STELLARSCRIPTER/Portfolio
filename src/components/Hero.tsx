@@ -98,7 +98,7 @@ export default function Hero({ onScrollToSection }: HeroProps) {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="font-sans font-normal text-sm sm:text-base leading-relaxed text-[#B8B8B8] max-w-xl mb-10"
           >
-            Analytics engineer with an M.Sc in Mathematics and hands-on experience building end-to-end data platforms across Microsoft Fabric, PostgreSQL, and Python. At Frost & Sullivan, I own the CRM analytics layer tracking $2.5M+ in FY26 revenue across 7,600+ enquiries. Independently built CreditPulse — a live CRM analytics platform with four production ML models, deployed publicly. Targeting hybrid Marketing / RevOps Analytics Engineer roles where CRM domain fluency meets production-grade data engineering.
+            I turn CRM and business data into analytics solutions that support better decisions. At Frost & Sullivan, I work across CRM analytics, lead management, and data engineering. Outside work, I built CreditPulse, combining my background in Mathematics with machine learning.
           </motion.p>
 
           <motion.div
