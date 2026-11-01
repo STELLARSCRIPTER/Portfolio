@@ -82,7 +82,8 @@ function Counter({ targetValue, duration = 1200, labelPrefix = "0", suffixStr = 
     return () => clearInterval(timer);
   }, [hasAnimated, targetValue, duration]);
 
-const formattedCount = (count < 10 && Number.isInteger(count)) ? `0${count}` : `${count}`;
+  const formattedCount = (count < 10 && Number.isInteger(count)) ? `0${count}` : `${count}`;
+  
   return (
     <div ref={elementRef} className="text-center md:text-left">
       <div className="font-mono text-3xl sm:text-4xl lg:text-5xl font-black text-blue-500 tracking-tight leading-none mb-1">
@@ -116,7 +117,6 @@ export default function About() {
               ABOUT ME
             </h2>
             
-            {/* NEW PARAGRAPH STRUCTURE */}
             <div className="space-y-6 mb-6">
               <p className="font-sans text-sm sm:text-base leading-relaxed text-[#B8B8B8]">
                 Hi, I'm Sanjay, a mathematics graduate working in CRM analytics and data engineering at Frost & Sullivan. I work with CRM and business data to improve lead management, track performance, and make information more useful for business decisions. My work involves Microsoft Fabric, SQL, Python, and Power BI. With a background in Mathematics, I've always been interested in understanding how things work. That curiosity has led me from mathematical studies into analytics, business technology, and machine learning.
@@ -164,8 +164,9 @@ export default function About() {
                     labelPrefix="0"
                   />
                   <div className="mt-4">
-                    <h4 className="font-sans font-bold text-xs sm:text-sm text-[#FFFFFF] tracking-tight mb-1 uppercase">
-                      {stat.label.replace('+', '')}{stat.label.includes('Years') || stat.label.includes('Companies') || stat.label.includes('Projects') || stat.label.includes('Tools') ? '' : stat.suffix.replace(' Years Experience', '').replace(' Companies Worked', '').replace(' Projects Completed', '').replace(' Core Tools Utilized', '')}
+                    {/* Cleaned up the h4 to only show the label */}
+                    <h4 className="font-sans font-bold text-xs sm:text-sm text-[#FFFFFF] tracking-tight mb-2 uppercase">
+                      {stat.label.replace('+', '')}
                     </h4>
                     <p className="font-mono text-[9px] uppercase text-blue-400 tracking-wider mb-2 leading-none">
                       {stat.suffix.trim()}
