@@ -24,7 +24,7 @@ export interface ProjectItem {
   longDescription?: string;
   category: string;
   tech: string[];
-  imageType: 'dashboard' | 'campaign' | 'crm' | 'bi' | 'stats';
+  imageType: 'Candlestick' | 'financial-network' | 'crm' | 'bi' | 'stats';
   caseStudyMetrics?: { label: string; value: string }[];
   keyOutcomes?: string[];
   liveDemo?: string;

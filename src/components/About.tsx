@@ -95,12 +95,12 @@ function Counter({ targetValue, duration = 1200, labelPrefix = "0", suffixStr = 
 
 export default function About() {
   const strengths = [
-    'CRM Operations & Lead Management',
-    'Data Analytics & Reporting',
-    'ML-Powered Lead Scoring & Risk Segmentation',
-    'Campaign Performance Analysis',
-    'Business Process Optimization',
-    'Strategic Decision Support'
+    'Mathematical and Statistical Reasoning',
+    'Financial Data Analysis',
+    'Quantitative Modelling',
+    'Risk Analytics',
+    'Machine Learning',
+    'Data Engineering and Computational Analytics'
   ];
 
   return (
@@ -119,10 +119,13 @@ export default function About() {
             
             <div className="space-y-6 mb-6">
               <p className="font-sans text-sm sm:text-base leading-relaxed text-[#B8B8B8]">
-                Hi, I'm Sanjay, a mathematics graduate working in CRM analytics and data engineering at Frost & Sullivan. I work with CRM and business data to improve lead management, track performance, and make information more useful for business decisions. My work involves Microsoft Fabric, SQL, Python, and Power BI. With a background in Mathematics, I've always been interested in understanding how things work. That curiosity has led me from mathematical studies into analytics, business technology, and machine learning.
-              </p>
-              <p className="font-sans text-sm sm:text-base leading-relaxed text-[#B8B8B8]">
-                I also built CreditPulse, an independent CRM &amp; RevOps analytics project that combines data engineering, machine learning, and interactive dashboards.
+                Hi, I'm Sanjay, an M.Sc. Mathematics graduate with a professional background in data analytics, engineering and business intelligence. My interests lie at the intersection of mathematics, financial markets, statistical modelling and quantitative research.
+
+At Frost & Sullivan, I work with large-scale commercial datasets, building analytical pipelines, data models and reporting systems using SQL, Python, Microsoft Fabric and Power BI. This experience has strengthened my ability to work with complex datasets, investigate data quality and translate analytical findings into useful decisions.
+
+Beyond my professional role, I independently develop quantitative projects spanning financial time-series analysis, credit risk modelling, portfolio risk, machine learning and statistical inference. My work combines mathematical reasoning with practical implementation and model evaluation.
+
+I am particularly interested in quantitative research, financial risk analytics and investment analytics, where statistical thinking and computational methods meet real-world financial problems.
               </p>
               <p className="font-sans text-sm sm:text-base leading-relaxed text-[#B8B8B8]">
                 Outside work, I train in MMA, including boxing, kickboxing, Muay Thai, and grappling. It's something I genuinely enjoy pursuing alongside my interest in technology.

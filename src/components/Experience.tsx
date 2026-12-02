@@ -61,7 +61,7 @@ export default function Experience() {
                   </div>
                   <div>
                     <h3 className="font-sans font-black text-xl text-white uppercase tracking-tight">
-                      CRM Executive
+                      CUSTOMER EXPERIENCE / CRM ANALYTICS EXECUTIVE
                     </h3>
                     <div className="flex items-center gap-2 mt-1">
                       {/* Premium Text representation of Frost & Sullivan */}

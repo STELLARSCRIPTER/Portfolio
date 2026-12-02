@@ -8,8 +8,8 @@ interface HeroProps {
 
 export default function Hero({ onScrollToSection }: HeroProps) {
    const techBadges = [
-    'MARKETING / REVOPS ANALYTICS',
-    'CRM PIPELINES',
+    'FINANCIAL ANALYTICS',
+    'STATISTICAL MODELLING',
     'ML LEAD SCORING',
     'SURVIVAL ANALYSIS',
     'UPLIFT MODELING',
@@ -77,10 +77,10 @@ export default function Hero({ onScrollToSection }: HeroProps) {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="font-sans font-black text-4xl sm:text-5xl lg:text-6xl tracking-tight text-[#FFFFFF] leading-[1.1] mb-6 uppercase"
           >
-           MARKETING / REVOPS <br className="hidden sm:inline" />
+           RESEARCHING MARKETS <br className="hidden sm:inline" />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-blue-300">
-               ANALYTICS ENGINEER
-            </span>
+               THE SCIENCE OF FINANCIAL MARKETS 
+            </span> 
           </motion.h1>
 
           <motion.p
@@ -89,16 +89,15 @@ export default function Hero({ onScrollToSection }: HeroProps) {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="font-sans font-semibold text-sm sm:text-base tracking-wider text-blue-400 mb-6 uppercase"
           >
-            END-TO-END CRM PIPELINES • ML LEAD SCORING • SURVIVAL ANALYSIS • UPLIFT MODELING • FABRIC • PYTHON + POSTGRESQL
+            Python & SQL • ML LEAD SCORING • SURVIVAL ANALYSIS • UPLIFT MODELING • FABRIC • POSTGRESQL
           </motion.p>
-
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
             className="font-sans font-normal text-sm sm:text-base leading-relaxed text-[#B8B8B8] max-w-xl mb-10"
           >
-            I turn CRM and business data into analytics solutions that support better decisions. At Frost & Sullivan, I work across CRM analytics, lead management, and data engineering. Outside work, I built CreditPulse, combining my background in Mathematics with machine learning.
+          I combine mathematical foundations, statistical methods and programming to investigate financial markets, model risk and build data-driven analytical systems.
           </motion.p>
 
           <motion.div

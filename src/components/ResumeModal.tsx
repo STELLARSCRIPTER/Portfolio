@@ -110,7 +110,7 @@ Focus: Mathematical Modeling, Advanced Regression Analysis, Statistical Distribu
                       Sanjay Kumar
                     </h1>
                     <p className="font-mono text-[10px] text-blue-400 uppercase tracking-widest mt-1 font-semibold print:text-blue-700">
-                      CRM Operations &bull; Business Intelligence &bull; Systems Analytics
+                      MATHEMATICS &bull; QUANTITATIVE RESEARCH &bull; Systems Analytics
                     </p>
                   </div>
                   <div className="text-left md:text-right font-mono text-[11px] text-[#B8B8B8] space-y-1 print:text-black">

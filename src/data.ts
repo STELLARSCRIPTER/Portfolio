@@ -1,10 +1,10 @@
 import { ExperienceItem, SkillCategory, ProjectItem } from './types';
 
 export const statsData = [
-  { value: 2.5, label: '$2.5M+', suffix: 'FY26 Revenue Tracked', desc: '' },
-  { value: 6, label: '06+', suffix: 'Projects Shipped', desc: 'End-to-end analytics, ML, BI, and CRM builds.' },
-  { value: 12, label: '12+', suffix: 'Core Tools', desc: 'Python, SQL, PostgreSQL, Fabric, Power BI, Streamlit, XGBoost, more.' },
-  { value: 4, label: '04+', suffix: 'ML Models in Production', desc: 'Lead scoring, survival analysis, CLV, and causal uplift.' }
+  { value: 2.5, label: '$2.5M+', suffix: 'Credit records', desc: 'Large-scale LendingClub analysis' },
+  { value: 1.5, label: '1.5M+', suffix: 'Research records', desc: 'NEXUS synthetic financial dataset' },
+  { value: 10, label: '10K', suffix: 'Monte Carlo simulations', desc: 'NEXUS portfolio risk analysis' },
+  { value: 3, label: '03+', suffix: 'Featured research projects', desc: 'Markets, credit risk and financial analytics' }
 ];
  
 export const experienceData: ExperienceItem[] = [
@@ -15,14 +15,15 @@ export const experienceData: ExperienceItem[] = [
     position: 'Executive — Customer Experience (CRM Analytics)',
     duration: 'December 2025 – Present',
     responsibilities: [
-      'Own the CRM analytics layer for the India business — building Microsoft Fabric dashboards tracking $2.5M+ in FY26 revenue across 7,600+ enquiries, 3,200+ leads, and 4,400+ firmographic records across Americas, APAC, EU, Middle East, and South Asia.',
-      'Designed multi-page Power BI reports covering sales performance by practice area, revenue by request type / service / quarter, and lead-source attribution — used weekly by senior commercial stakeholders.',
-      'Built DAX measures and semantic models to surface KPI trends (MoM revenue movement, enquiry-to-lead conversion, channel attribution) with no manual refresh overhead.',
-      'Integrated multi-source data (Excel, SharePoint, SQL Server, Dynamics 365, HubSpot, master datasets) via Power Query and Microsoft Fabric — eliminating manual consolidation across four business accounts.',
-      'Ran CRM data operations at scale — lead qualification, routing, deduplication, contact enrichment, and high-volume processing for thousands of records per week.',
-      'Partnered with marketing and sales to structure lead-source taxonomy (Direct/Web, Internal Referral, Email Marketing, External Distributors, PR/Social, Conference/Webinar) that now drives channel-level reporting decisions.'
+      'Develop analytical data pipelines and reporting systems across large, multi-source commercial datasets using Microsoft Fabric, SQL and Python.',
+      'Build structured analytical datasets and Power BI semantic models to examine revenue movements, business segments, service performance and quarterly trends.',
+      'Design DAX measures and analytical metrics for revenue movement, enquiry-to-lead conversion and lead-source attribution.',
+      'Integrate and transform data from Dynamics 365, HubSpot, SQL Server, SharePoint and Excel into consolidated analytical datasets.',
+      'Automate high-volume data extraction and processing workflows, including pagination-based exports beyond standard Dynamics 365 record limits.',
+      'Perform data validation, deduplication, classification and enrichment across thousands of records to improve analytical data quality.',
+      'Develop reporting solutions supporting commercial performance analysis and senior management decision-making.'
     ],
-    tech: ['Microsoft Fabric', 'Power BI', 'DAX', 'Power Query', 'SQL', 'Dynamics 365', 'HubSpot'],
+    tech: ['SQL', 'Python', 'Microsoft Fabric',  'PySpark', 'Power Query', 'Power BI', 'Dynamics 365', 'HubSpot'],
     logoType: 'consulting'
   },
   {
@@ -38,72 +39,119 @@ export const experienceData: ExperienceItem[] = [
       'Generated granular ROI analysis and custom Power BI dashboards bound to live Excel reports, delivering instant marketing insights.',
       'Coordinated across sales, creative, and analytics teams to define reporting requirements, standardise metric definitions, and remove ambiguity in performance discussions.'
     ],
-    tech: ['Meta Ads', 'Google Ads', 'Power BI', 'Excel', 'Campaign Analytics', 'ROI Analysis'],
+    tech: ['Meta Ads', 'Google Ads', 'Power BI', 'Excel', 'Campaign Analytics', 'ROI Analysis', 'Marketing Performance Dashboards'],
     logoType: 'digital'
   }
 ];
 
 export const skillCategories: SkillCategory[] = [
   {
-    title: 'Data Engineering',
-    icon: 'Database',
+    title: 'QUANTITATIVE & TECHNICAL SKILLS',
+    icon: 'MATHEMATICS & STATISTICS',
     skills: [
-      'Microsoft Fabric',
-      'PostgreSQL',
-      'PySpark',
-      'Spark SQL',
-      'Medallion Architecture',
-      'ETL Pipeline Design',
-      'Star Schema',
-      'Data Quality'
+      'Probability Theory',
+      'Statistical Inference',
+      'Regression Analysis',
+      'Hypothesis Testing',
+      'Time-Series Analysis',
+      'Optimization',
+      'Survival Analysis',
+      'Econometrics fundamentals'
     ]
   },
   {
-    title: 'Analytics & BI',
+    title: 'FINANCIAL & RISK ANALYTICS',
     icon: 'BarChart3',
     skills: [
-      'Power BI',
-      'DAX',
-      'Power Query',
-      'Semantic Models',
-      'Streamlit',
-      'Plotly',
-      'KPI Reporting',
-      'Executive Dashboards'
+      'Financial Time-Series Modelling',
+      'Portfolio Risk Analysis',
+      'Credit Risk Modelling',
+      'Volatility Modelling',
+      'Monte Carlo Simulation',
+      'Value at Risk (VaR)',
+      'Risk Classification',
+      'Investment Analytics'
     ]
   },
   {
     title: 'Machine Learning',
     icon: 'BrainCircuit',
     skills: [
-      'scikit-learn',
+      'Logistic Regression',
       'XGBoost',
       'Cox Proportional Hazards',
-      'Logistic Regression',
       'Random Forest',
-      'Model Calibration',
+      'Model Evaluation',
       'Quantile Risk Tiers',
-      'Uplift Modeling (T-learner)',
+      'Causal Uplift Modelling',
       'Customer Lifetime Value'
     ]
   },
   {
-    title: 'CRM & RevOps',
+    title: 'COMPUTATIONAL & DATA TOOLS',
     icon: 'Hub',
     skills: [
-      'HubSpot',
-      'Microsoft Dynamics 365',
-      'Lead Scoring',
-      'Lead Routing',
-      'Funnel Analytics',
-      'Campaign Attribution',
-      'Customer Segmentation',
-      'Revenue Operations'
+      'Python (Pandas, NumPy, SciPy)',
+      'SQL & PostgreSQL',
+      'PySpark & Spark SQL',
+      'Scikit-learn',
+      'Microsoft Fabric',
+      'Git & GitHub',
+      'Stream lit',
+      'Power BI'
     ]
   }
 ];
 
 export const projectData: ProjectItem[] = [
+    {
+  id: 'project-marketlab',
+  title: 'MARKETLAB - FINANCIAL TIME-SERIES & VOLATILITY RESEARCH',
+  githubUrl: 'https://github.com/STELLARSCRIPTER/MARKETLAB',
+  description: 'An independent quantitative research project investigating financial market behaviour through statistical diagnostics, volatility modelling, and empirical evaluation across SPY, QQQ, IWM, TLT, and GLD.',
+  longDescription: 'A Python-based quantitative research framework combining financial time-series analysis, statistical hypothesis testing, and volatility modelling. The project examines return distributions, autocorrelation, conditional heteroskedasticity, and volatility dynamics using Jarque–Bera, Ljung–Box, and ARCH LM diagnostics, alongside EWMA and GARCH models. Emphasises empirical validation, out-of-sample evaluation, and understanding the limitations of statistical models in financial markets.',
+  category: 'Quantitative Research',
+  tech: ['Python', 'Pandas', 'NumPy', 'SciPy', 'Statsmodels', 'GARCH', 'EWMA', 'Financial Time Series'],
+  imageType: 'candlestick',
+  caseStudyMetrics: [
+    { label: 'Financial Instruments', value: '5' },
+    { label: 'Volatility Frameworks', value: '2' },
+    { label: 'Statistical Diagnostics', value: '3' }
+  ],
+  keyOutcomes: [
+    'Conducted financial return analysis across SPY, QQQ, IWM, TLT, and GLD to investigate distribution characteristics and market behaviour.',
+    'Applied Jarque–Bera, Ljung–Box, and ARCH LM tests to examine normality, autocorrelation, and conditional heteroskedasticity.',
+    'Implemented EWMA and GARCH volatility modelling to analyse changing market risk dynamics.',
+    'Evaluated model performance using out-of-sample testing to assess forecasting behaviour beyond the estimation period.',
+    'Examined the assumptions and limitations of statistical volatility models when applied to financial market data.'
+  ]
+},
+
+{
+  id: 'project-nexus',
+  title: 'NEXUS - INSTITUTIONAL FINANCIAL DATA & RISK ANALYTICS',
+  description: 'A large-scale financial analytics platform built around 1.5 million synthetic institutional and private-equity records, combining predictive modelling, survival analysis, network analytics, and portfolio risk simulation.',
+  longDescription: 'An end-to-end financial data analytics platform built using a Bronze–Silver–Gold medallion architecture. NEXUS integrates large-scale data processing, entity resolution, machine learning, survival analysis, financial network modelling, and Monte Carlo risk simulation. The analytical framework includes XGBoost-based 90-day inactivity prediction, Kaplan–Meier survival estimation, Cox Proportional Hazards modelling, NetworkX relationship analysis, ARIMA time-series modelling, Isolation Forest anomaly detection, and HHI-based concentration analysis. The project demonstrates how interconnected financial datasets can be transformed into structured predictive and risk-oriented insights.',
+  category: 'Quantitative Analytics',
+  tech: ['Python', 'SQL', 'PySpark', 'XGBoost', 'Scikit-learn', 'Lifelines', 'NetworkX', 'Statsmodels', 'Monte Carlo Simulation'],
+  imageType: 'financial-network',
+  caseStudyMetrics: [
+    { label: 'Financial Records', value: '1.5M+' },
+    { label: 'Relationships Analysed', value: '48K+' },
+    { label: 'Duplicates Identified', value: '2,300+' },
+    { label: 'Monte Carlo Simulations', value: '10,000' }
+  ],
+  keyOutcomes: [
+    'Designed a Bronze–Silver–Gold data architecture to process and organise approximately 1.5 million synthetic institutional and private-equity records.',
+    'Implemented entity resolution using RapidFuzz, identifying approximately 2,300 duplicate records across financial datasets.',
+    'Developed XGBoost-based predictive modelling to identify entities at risk of 90-day inactivity.',
+    'Applied Kaplan–Meier survival estimation and Cox Proportional Hazards modelling to investigate time-to-event behaviour.',
+    'Built NetworkX-based relationship analytics covering more than 48,000 financial connections.',
+    'Implemented 10,000 Monte Carlo simulations for portfolio risk analysis.',
+    'Integrated ARIMA time-series modelling, Isolation Forest anomaly detection, and HHI-based concentration analysis into the analytical framework.'
+  ]
+},
+
   {
     id: 'project-creditpulse',
     title: 'CreditPulse — CRM & RevOps Analytics Platform',
@@ -175,45 +223,6 @@ export const projectData: ProjectItem[] = [
       'Developed a 7-page Power BI dashboard to explore portfolio risk, loan characteristics, and model performance.'
     ]
   },
-  {
-    id: 'project-bi',
-    title: 'Business Intelligence Dashboard',
-    subtitle: 'Stakeholder Strategic Reporting Portal',
-    description: 'A consulting-style Power BI solution tailored for corporate managers — delivering real-time strategic support by visualising market expansion indices and pipeline performance.',
-    longDescription: 'A custom BI dashboard structured in a clean Swiss-minimalist layout mirroring Frost & Sullivan and McKinsey-style information density. Emphasises clean grid alignments, structural colour accents, and extreme legibility of high-priority metrics.',
-    category: 'Business Intelligence',
-    tech: ['Power BI', 'SQL Server', 'UI/UX Design', 'Data Visualization'],
-    imageType: 'bi',
-    caseStudyMetrics: [
-      { label: 'Executive Adoption Rate', value: '92%' },
-      { label: 'Time-to-Insight', value: '<5s' },
-      { label: 'Cross-functional Panels', value: '6' }
-    ],
-    keyOutcomes: [
-      'Built tailored report structures prioritising core metrics with zero dashboard noise.',
-      'Constructed highly performant queries addressing complex nested SQL databases.',
-      'Deployed strict role-based access configurations to protect sensitive corporate intelligence.'
-    ]
-  },
-  {
-    id: 'project-stats',
-    title: 'Statistical Research & Data Analysis',
-    subtitle: 'Mathematical Models for Lead Scoring',
-    description: 'Academic and professional research exploring mathematical regression models and predictive analytics for marketing campaign lead classification.',
-    longDescription: 'Leveraging post-graduate mathematics expertise, this project models the correlation between early campaign engagement values and eventual lifecycle conversion probability using Python statistical libraries.',
-    category: 'Technical & Business',
-    tech: ['Python', 'Pandas/NumPy', 'Regression Analysis', 'Mathematical Modeling'],
-    imageType: 'stats',
-    caseStudyMetrics: [
-      { label: 'Scoring Predictive Power', value: '89%' },
-      { label: 'Mathematics Formulations', value: '3' },
-      { label: 'Audited Samples', value: '25K+' }
-    ],
-    keyOutcomes: [
-      'Applied advanced regression analysis to estimate dynamic weight assignments.',
-      'Reduced manual verification overhead by automatically filtering outlier registrations.',
-      'Drafted clear mathematical methodologies translated into corporate language for C-suite decision makers.'
-    ]
-  }
+  
 ];
 

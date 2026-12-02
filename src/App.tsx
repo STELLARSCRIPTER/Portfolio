@@ -62,7 +62,7 @@ export default function App() {
             </div>
             
             <p className="font-sans text-xs text-[#B8B8B8] max-w-sm leading-normal">
-              © 2026 Sanjay Kumar. Executive Data &amp; CRM Portfolio. <br /> 
+              © 2026 Sanjay Kumar. MATHEMATICS  &amp; QUANTITATIVE RESEARCH. <br /> 
             </p>
           </div>
 
